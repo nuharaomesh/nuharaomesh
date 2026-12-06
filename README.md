@@ -95,5 +95,9 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="/assets/footer.jpeg" alt="Welcome Banner" width="100%">
+</p>
+
 ![](https://nirzak-streak-stats.vercel.app/?user=nuharaomesh&theme=dark&hide_border=false)<br/>
 
